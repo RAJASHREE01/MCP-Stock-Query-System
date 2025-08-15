@@ -1,6 +1,6 @@
 # MCP STOCK QUERY SYSTEM
-A simple mcp client and mcp server. 
-The stock retrieval system uses a .csv file for the data and yahoo finance for analysing ticker. 
+A simple mcp client and mcp server. <br>
+The stock retrieval system uses a .csv file for the data and yahoo finance for analysing ticker. <br>
 LLM -> Gemini 
 
 #### Dependencies
